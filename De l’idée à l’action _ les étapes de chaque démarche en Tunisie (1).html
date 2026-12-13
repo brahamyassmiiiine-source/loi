@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="color-scheme" content="light only">
+<meta name="supported-color-schemes" content="light">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>De l’idée à l’action : protéger et lancer ton projet en Tunisie</title>
+<style>
+:root{--ink:#10263f;--mut:#566879;--line:#dbe6ef;--card:#fff;--brand:#0b7a8a;--gold:#ffc83d;color-scheme:light only;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;font:16px/1.55 "Trebuchet MS","Segoe UI",system-ui,sans-serif;color:var(--ink);background:linear-gradient(180deg,#e6f6ff 0,#fff 38%,#f1fbf5 100%);overflow-x:hidden}
+.bg{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden}
+.bg canvas{position:absolute;inset:0;width:100%;height:100%}
+.blob{position:absolute;border-radius:50%;filter:blur(70px);opacity:.42;animation:float 20s ease-in-out infinite}
+.b1{width:380px;height:380px;background:#8fd8ff;left:-80px;top:8%}
+.b2{width:340px;height:340px;background:#ffd6a8;right:-60px;top:30%;animation-delay:-6s}
+.b3{width:320px;height:320px;background:#b7f0cf;left:30%;bottom:-80px;animation-delay:-11s}
+@keyframes float{50%{transform:translate(40px,-30px) scale(1.1)}}
+header{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 18px;background:rgba(255,255,255,.86);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.logo{font-weight:800;font-size:18px;letter-spacing:-.2px}.logo span{color:var(--brand)}
+nav{display:flex;gap:4px;flex-wrap:wrap}
+nav a{color:var(--ink);text-decoration:none;font-weight:600;font-size:14px;padding:6px 11px;border-radius:20px;transition:background .2s}
+nav a:hover{background:#e8f4f8}
+main{position:relative;z-index:1}
+section{max-width:1060px;margin:0 auto;padding:46px 18px}
+h1{font-size:clamp(32px,5.4vw,54px);line-height:1.06;margin:0 0 14px;letter-spacing:-1px}
+h1 em{font-style:normal;background:linear-gradient(90deg,#0b7a8a,#7b5cd6,#e4572e);-webkit-background-clip:text;background-clip:text;color:transparent}
+h2{font-size:clamp(24px,3.4vw,34px);margin:0 0 6px;letter-spacing:-.5px}
+h3{margin:0 0 6px;font-size:18px}
+.lead{font-size:18px;color:var(--mut);max-width:560px}
+.sub{color:var(--mut);margin:0 0 22px}
+.hero{display:grid;grid-template-columns:1.15fr .85fr;gap:30px;align-items:center;padding-top:34px}
+@media(max-width:820px){.hero{grid-template-columns:1fr}.orbit{margin:0 auto}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;box-shadow:0 10px 30px rgba(16,38,63,.07)}
+.idea{padding:18px;margin-top:20px}
+.idea label{font-weight:700;display:block;margin-bottom:6px}
+textarea{width:100%;min-height:104px;font:inherit;padding:12px 14px;border:2px solid var(--line);border-radius:14px;resize:vertical;color:var(--ink);background:#fff;transition:border-color .2s,box-shadow .2s}
+textarea:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 4px rgba(11,122,138,.15)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.ch{font:inherit;font-size:14px;border:2px solid var(--line);background:#fff;color:var(--ink);border-radius:20px;padding:6px 12px;cursor:pointer;transition:all .2s}
+.ch:hover{transform:translateY(-2px);border-color:var(--c,var(--brand))}
+.ch.on{background:var(--c,var(--brand));border-color:var(--c,var(--brand));color:#fff}
+.ex{font-size:13px;color:var(--mut)}
+.btn{font:inherit;font-weight:700;border:0;border-radius:14px;padding:13px 20px;cursor:pointer;background:var(--brand);color:#fff;box-shadow:0 5px 0 #075a66;transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translateY(-2px)}.btn:active{transform:translateY(3px);box-shadow:0 1px 0 #075a66}
+.btn.alt{background:#fff;color:var(--ink);border:2px solid var(--line);box-shadow:0 4px 0 var(--line)}
+.btn.ai{background:linear-gradient(90deg,#7b5cd6,#0b7a8a);box-shadow:0 5px 0 #4b3a96}
+.btn:disabled{opacity:.5;cursor:wait}
+.row{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+button:focus-visible,a:focus-visible,textarea:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.orbit{position:relative;width:min(380px,84vw);aspect-ratio:1}
+.core{position:absolute;inset:34%;border-radius:50%;background:linear-gradient(135deg,#fff,#e6f6ff);box-shadow:0 0 50px rgba(11,122,138,.35);display:grid;place-items:center;font-size:54px;animation:pulse 3s ease-in-out infinite}
+@keyframes pulse{50%{transform:scale(1.08)}}
+.ring{position:absolute;inset:0;border:2px dashed rgba(11,122,138,.3);border-radius:50%;animation:spin 36s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes unspin{to{rotate:-360deg}}
+.it{position:absolute;left:50%;top:50%;width:66px;height:66px;margin:-33px;border-radius:50%;background:#fff;border:3px solid var(--c);display:grid;place-items:center;font-size:30px;box-shadow:0 6px 16px rgba(0,0,0,.12);transform:rotate(var(--a)) translateY(calc(var(--r) * -1)) rotate(calc(var(--a) * -1));animation:unspin 36s linear infinite;cursor:pointer;padding:0;font-family:inherit}
+.it small{position:absolute;top:100%;font-size:11px;font-weight:700;white-space:nowrap;margin-top:2px;color:var(--ink)}
+.trust{display:flex;gap:16px;flex-wrap:wrap;margin-top:16px;color:var(--mut);font-size:14px}
+.rv{opacity:0;transform:translateY(24px);transition:opacity .6s,transform .6s}
+.rv.in{opacity:1;transform:none}
+#resultat{display:none}
+#resultat.show{display:block}
+.rec{display:grid;grid-template-columns:64px 1fr;gap:14px;padding:16px;margin-bottom:12px;border-left:7px solid var(--c)}
+.rec .ico{width:60px;height:60px;border-radius:16px;display:grid;place-items:center;font-size:30px;background:color-mix(in srgb,var(--c) 14%,#fff)}
+.lvl{font-size:12px;font-weight:700;color:var(--c);text-transform:uppercase;letter-spacing:.5px}
+.meter{height:9px;border-radius:6px;background:#e8eff5;margin:6px 0 8px;overflow:hidden}
+.meter i{display:block;height:100%;width:0;background:var(--c);border-radius:6px;transition:width 1.1s cubic-bezier(.2,.8,.2,1)}
+.rec p{margin:4px 0}
+.alert{background:#fff8e6;border:1px solid #f3dc9a;border-radius:14px;padding:11px 14px;margin:8px 0;font-size:15px}
+.tl{position:relative;margin:10px 0 0;padding-left:44px}
+.tl::before{content:"";position:absolute;left:17px;top:6px;bottom:6px;width:3px;background:linear-gradient(var(--c,#0b7a8a),#cfe3ec);border-radius:2px}
+.st{position:relative;padding:0 0 16px;animation:up .5s both;animation-delay:calc(var(--j,0)*90ms)}
+.st .n{position:absolute;left:-44px;top:0;width:36px;height:36px;border-radius:50%;background:var(--c,#0b7a8a);color:#fff;font-weight:800;display:grid;place-items:center;box-shadow:0 0 0 5px #fff}
+.st b{display:block}.st span{color:var(--mut);font-size:15px}
+@keyframes up{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.grid5{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px}
+.rc{padding:18px;cursor:pointer;text-align:left;font:inherit;color:var(--ink);border-top:6px solid var(--c);transition:transform .25s,box-shadow .25s}
+.rc:hover{transform:translateY(-8px) rotate(-.6deg);box-shadow:0 18px 36px rgba(16,38,63,.14)}
+.rc .ico{font-size:38px;display:block;margin-bottom:6px;animation:bob 3.4s ease-in-out infinite}
+@keyframes bob{50%{translate:0 -5px}}
+.rc small{color:var(--mut);display:block}
+.seg{display:inline-flex;background:#eaf2f7;border-radius:14px;padding:4px;gap:4px;margin:6px 0 14px;flex-wrap:wrap}
+.seg button{font:inherit;font-weight:700;border:0;background:none;padding:8px 14px;border-radius:11px;cursor:pointer;color:var(--ink)}
+.seg button.on{background:var(--c,#0b7a8a);color:#fff}
+.stepper{display:flex;gap:6px;margin:12px 0;overflow-x:auto;padding-bottom:6px}
+.sp{flex:1;min-width:112px;font:inherit;text-align:left;border:2px solid var(--line);background:#fff;border-radius:14px;padding:10px;cursor:pointer;color:var(--ink);transition:all .25s}
+.sp b{display:block;font-size:12px;color:var(--c)}
+.sp.on{background:var(--c);border-color:var(--c);color:#fff;transform:translateY(-4px)}.sp.on b{color:#fff}
+.sp.past{border-color:var(--c)}
+.pbar{height:6px;background:#e6eef4;border-radius:4px;overflow:hidden;margin-bottom:10px}.pbar i{display:block;height:100%;background:var(--c);width:0;transition:width .5s}
+.sd{padding:14px 16px;border-radius:14px;background:color-mix(in srgb,var(--c) 10%,#fff);border:1px solid color-mix(in srgb,var(--c) 30%,#fff);min-height:86px;animation:up .4s both}
+.tw{overflow-x:auto}
+table{border-collapse:separate;border-spacing:0;width:100%;min-width:720px;font-size:14.5px}
+th,td{padding:12px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:#f1f7fb;position:sticky;top:0}
+td:first-child{font-weight:800;border-left:6px solid var(--c);cursor:pointer;white-space:nowrap}
+tr:hover td{background:#f8fcff}
+.modal{position:fixed;inset:0;z-index:40;background:rgba(10,25,45,.5);display:none;overflow:auto;padding:14px;backdrop-filter:blur(3px)}
+.modal.show{display:block}
+.mc{max-width:820px;margin:20px auto;background:#fff;border-radius:22px;padding:20px;border-top:8px solid var(--c);animation:up .35s both}
+.x{float:right}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:10px}
+.fact{border:1px solid var(--line);border-radius:14px;padding:10px 12px;background:#f9fcfe}
+.fact small{color:var(--mut);display:block}
+.fact b{display:block}
+ul.l{margin:6px 0 0;padding-left:20px}
+ul.l li{margin:4px 0}
+.docs{display:flex;flex-wrap:wrap;gap:8px}
+.doc{background:#fff;border:1px solid var(--line);border-radius:10px;padding:8px 12px;font-size:14px}
+.doc::before{content:"📄 "}
+.srcl{display:block;border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin-bottom:8px;color:var(--ink);text-decoration:none;background:#fff}
+a.srcl:hover{border-color:var(--brand);box-shadow:0 4px 14px rgba(11,122,138,.15)}
+.srcl small{color:var(--mut);display:block}
+footer{position:relative;z-index:1;text-align:center;color:var(--mut);font-size:13px;padding:30px 18px 50px}
+.spin{display:inline-block;width:18px;height:18px;border:3px solid #fff;border-top-color:transparent;border-radius:50%;animation:spin .8s linear infinite;vertical-align:-3px;margin-right:6px}
+
+#demarche{display:none;max-width:1060px;margin:0 auto;padding:30px 18px 46px}
+#demarche.show{display:block}
+.rc .cn{display:block;margin-top:10px;font-weight:800;color:var(--c)}
+.tlw{position:relative}
+.tlw::before{content:"";position:absolute;left:22px;top:22px;bottom:22px;width:3px;background:linear-gradient(var(--c),#d3e3ec);border-radius:2px}
+.sc2{display:grid;grid-template-columns:48px 1fr;gap:14px;position:relative;margin-bottom:16px}
+.sc2 .num{width:46px;height:46px;border-radius:50%;background:var(--c);color:#fff;font-weight:800;font-size:18px;display:grid;place-items:center;box-shadow:0 0 0 6px #f7fbfe;z-index:1;transition:background .3s,transform .3s}
+.sc2.done .num{background:#2e9e5b;transform:scale(1.08)}
+.sc2 .bd{background:#fff;border:1px solid var(--line);border-left:6px solid var(--c);border-radius:18px;padding:16px 18px;box-shadow:0 8px 22px rgba(16,38,63,.06);transition:background .3s,border-color .3s}
+.sc2.done .bd{background:#f1fbf5;border-color:#bfe8cf;border-left-color:#2e9e5b}
+.ck{list-style:none;padding:0;margin:8px 0}
+.ck li{padding-left:30px;position:relative;margin:7px 0}
+.ck li::before{content:"✓";position:absolute;left:0;top:1px;width:21px;height:21px;border-radius:50%;background:color-mix(in srgb,var(--c) 16%,#fff);color:var(--c);font-weight:800;font-size:12px;display:grid;place-items:center}
+.nb{background:#fff8e6;border:1px solid #f3dc9a;border-radius:12px;padding:9px 12px;margin:8px 0;font-size:14.5px}
+.plus{background:color-mix(in srgb,var(--c) 8%,#fff);border-radius:12px;padding:9px 12px;margin:8px 0;font-size:14.5px;color:#3d5166}
+.dn{display:flex;gap:9px;align-items:center;cursor:pointer;font-weight:600;margin-top:10px;font-size:15px}
+.dn input{width:21px;height:21px;accent-color:#2e9e5b}
+.pg{height:11px;background:#e3edf4;border-radius:6px;overflow:hidden}
+.pg i{display:block;height:100%;background:var(--c);width:0;transition:width .6s}
+.back{background:none;border:0;font:inherit;font-weight:700;color:var(--brand);cursor:pointer;padding:0 0 12px;font-size:16px}
+.cf{position:fixed;top:-14px;width:8px;height:12px;z-index:60;animation:fall 1.9s linear forwards}
+@keyframes fall{to{transform:translateY(110vh) rotate(540deg)}}
+.cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px;margin-top:14px}
+.opt{font:inherit;text-align:left;border:2px solid var(--line);background:#fff;border-radius:20px;padding:22px;cursor:pointer;color:var(--ink);box-shadow:0 10px 26px rgba(16,38,63,.07);transition:transform .25s,box-shadow .25s,border-color .25s;animation:up .5s both;animation-delay:calc(var(--j,0)*110ms)}
+.opt:hover{transform:translateY(-8px);border-color:var(--c);box-shadow:0 18px 36px rgba(16,38,63,.14)}
+.opt .oi{font-size:44px;display:block;margin-bottom:8px}.opt b{display:block;font-size:18px}.opt small{color:var(--mut);display:block;margin-top:4px;font-size:14.5px}
+.more{margin-top:26px;border:1px solid var(--line);border-radius:16px;padding:12px 16px;background:#fff}.more summary{cursor:pointer;font-weight:700}
+.fab{position:fixed;right:18px;bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:50;font:inherit;font-weight:800;border:0;border-radius:30px;padding:14px 20px;background:linear-gradient(90deg,#7b5cd6,#0b7a8a);color:#fff;cursor:pointer;box-shadow:0 10px 26px rgba(11,122,138,.4);animation:bob 3s ease-in-out infinite}
+.chat{position:fixed;right:18px;bottom:calc(78px + env(safe-area-inset-bottom,0px));z-index:51;width:min(390px,calc(100vw - 24px));height:min(560px,72vh);background:#fff;border:1px solid var(--line);border-radius:22px;box-shadow:0 20px 50px rgba(16,38,63,.28);display:flex;flex-direction:column;overflow:hidden;animation:up .3s both}
+.chat[hidden]{display:none}
+.chh{display:flex;justify-content:space-between;align-items:center;padding:12px 16px;background:linear-gradient(90deg,#7b5cd6,#0b7a8a);color:#fff}
+.chh button{background:none;border:0;color:#fff;font-size:18px;cursor:pointer}
+#msgs{flex:1;overflow:auto;padding:14px;display:flex;flex-direction:column;gap:10px;background:#f6fbff}
+.msg{max-width:88%;padding:10px 13px;border-radius:16px;font-size:15px;line-height:1.45;animation:up .3s both}
+.msg.bot{background:#fff;border:1px solid var(--line);align-self:flex-start;border-bottom-left-radius:4px}
+.msg.me{background:var(--brand);color:#fff;align-self:flex-end;border-bottom-right-radius:4px}
+.msg.typ{animation:blink 1s infinite}
+@keyframes blink{50%{opacity:.4}}
+.opn{display:flex;flex-direction:column;gap:6px;margin-top:8px}
+.opn button{font:inherit;font-size:14px;font-weight:700;border:2px solid var(--brand);background:#fff;color:var(--brand);border-radius:12px;padding:6px 10px;cursor:pointer;text-align:left}
+#sug{display:flex;flex-wrap:wrap;gap:6px;padding:0 12px}
+#sug:not(:empty){padding-bottom:8px;background:#f6fbff}
+#cf{display:flex;gap:8px;padding:10px;border-top:1px solid var(--line)}
+#cf input{flex:1;font:inherit;padding:10px 12px;border:2px solid var(--line);border-radius:12px}
+#cf .btn{padding:10px 14px;box-shadow:none}
+@media print{.fab,.chat{display:none!important}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}.it{rotate:0deg}}
+@media print{header,.bg,.idea,.modal{display:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="bg" aria-hidden="true"><div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div><canvas id="net"></canvas></div>
+<header><div class="logo">💡<span>→</span>🚀 Idée à l’action</div><nav><a href="#droits">Démarches</a><a href="#conseil">Conseil</a></nav></header>
+<main>
+<section class="hero" id="accueil">
+  <div>
+    <h1>Choisis ta démarche. On t’explique <em>chaque étape</em>.</h1>
+    <p class="lead">Label Startup, brevet, droit d’auteur, marque, dessin et modèle : les étapes à suivre une par une, avec les documents, les délais, les coûts et la loi.</p>
+    <div class="cta"><a class="btn" href="#droits" style="text-decoration:none;display:inline-block">Voir les démarches</a><a class="btn alt" href="#conseil" style="text-decoration:none;display:inline-block">Pas sûr ? Décris ton idée</a></div>
+    <div class="trust"><span>✅ Étapes détaillées</span><span>📄 Documents à préparer</span><span>📚 Sources officielles</span></div>
+  </div>
+  <div class="orbit" id="orb" aria-label="Les cinq démarches"><div class="ring"></div><div class="core">💡</div></div>
+</section>
+<section id="droits" class="rv">
+  <h2>Quelle démarche veux-tu faire ?</h2>
+  <p class="sub">Touche une démarche, choisis ta situation, et suis les étapes une par une.</p>
+  <div class="grid5" id="g5"></div>
+</section>
+<div id="demarche" aria-live="polite"></div>
+<section id="conseil" class="rv">
+  <h2>Pas sûr de la bonne démarche ?</h2>
+  <p class="sub">Décris ton idée : le guide te dit quelles démarches te concernent et dans quel ordre.</p>
+  <div class="card idea" style="margin-top:0">
+    <label for="tx">Mon idée en quelques lignes</label>
+    <textarea id="tx" placeholder="Ex : une application qui connecte les agriculteurs aux acheteurs, avec un capteur low-cost pour mesurer l’humidité du sol…"></textarea>
+    <div class="ex">Exemples : <button class="ch" data-ex="0">📱 Application</button> <button class="ch" data-ex="1">🔧 Capteur</button> <button class="ch" data-ex="2">👕 Marque de mode</button> <button class="ch" data-ex="3">🫒 Packaging</button></div>
+    <div class="chips" id="tags"></div>
+    <div class="row"><button class="btn" id="go">Analyser mon idée</button><button class="btn ai" id="ai" hidden>✨ Analyse approfondie par IA</button></div>
+    <p class="ex" style="margin:10px 0 0">Guide pédagogique : ce n’est pas un avis juridique. Vérifie toujours auprès de l’organisme compétent.</p>
+  </div>
+</section>
+<section id="resultat" aria-live="polite"></section>
+</main>
+<footer>Textes consultés le 20 novembre 2026. Contenu pédagogique, non officiel : les lois, tarifs et délais peuvent changer.<br>Pour une décision importante, contacte l’INNORPI, l’OTDAV, le portail des Startups ou un avocat.</footer>
+<button class="fab" id="fab" aria-label="Ouvrir le conseiller">💬 <span>Conseiller</span></button>
+<div class="chat" id="chat" role="dialog" aria-label="Conseiller" hidden><div class="chh"><b>💬 Conseiller</b><button id="cx" aria-label="Fermer">✕</button></div><div id="msgs"></div><div id="sug"></div><form id="cf"><input id="ci" placeholder="Pose ta question…" autocomplete="off" aria-label="Ta question"><button class="btn" type="submit">Envoyer</button></form></div>
+<script>
+
+/* ===== DONNÉES ===== */
+const SRC={
+A:{n:"Startup Act : procédures et conditions d’obtention du label",d:"Diaporama du ministère des Technologies de la Communication et de l’économie numérique (document fourni)"},
+B:{n:"Parcours de labellisation en 5 étapes",d:"Fiche « Un processus simple et 100 % en ligne » (document fourni)"},
+C:{n:"Cours, chapitre 1 : le startup en Tunisie",d:"Conditions du label et avantages (document fourni)"},
+D:{n:"Loi n°2000-84 du 24 août 2000 relative aux brevets d’invention",d:"JORT n°68 du 25 août 2000 (document fourni)"},
+E:{n:"Fiche « Le brevet d’invention » (INNORPI)",d:"Pièces à fournir, tarifs et annuités (document fourni)"},
+F:{n:"Loi n°94-36 du 24 février 1994 relative à la propriété littéraire et artistique",d:"Texte modifié par la loi n°2009-33 du 23 juin 2009. WIPO Lex",u:"https://www.wipo.int/wipolex/fr/legislation/details/3840"},
+G:{n:"La propriété intellectuelle en Tunisie (fiche INPI, juillet 2025)",d:"Synthèse sur marques, brevets, dessins et modèles, droit d’auteur",u:"https://www.inpi.fr/sites/default/files/2025-09/Fiche%20PI%20Tunisie%202025.pdf"},
+H:{n:"Loi n°2001-36 du 17 avril 2001 relative aux marques de fabrique, de commerce et de services",d:"WIPO Lex",u:"https://www.wipo.int/wipolex/fr/legislation/details/3832"},
+I:{n:"Décret n°2001-1934 du 14 août 2001 : redevances des marques",d:"Montants de 2001, à vérifier auprès de l’INNORPI. WIPO Lex",u:"https://www.wipo.int/wipolex/fr/text/129868"},
+J:{n:"Loi n°2001-21 du 6 février 2001 relative aux dessins et modèles industriels",d:"WIPO Lex",u:"https://www.wipo.int/wipolex/fr/legislation/details/3828"},
+K:{n:"Décret n°2001-1985 du 27 août 2001 : redevances des dessins et modèles",d:"Montants de 2001, à vérifier auprès de l’INNORPI. WIPO Lex",u:"https://www.wipo.int/wipolex/fr/text/129854"},
+L:{n:"INNORPI : Institut national de la normalisation et de la propriété industrielle",d:"Site officiel : dépôt des brevets, marques, dessins et modèles",u:"https://www.innorpi.tn/fr"},
+M:{n:"OTDAV : Organisme tunisien des droits d’auteur et des droits voisins",d:"Site officiel : dépôt des œuvres, adhésion, redevances",u:"http://www.otdav.tn"},
+O:{n:"Norme NT 121.08 (2021) : rédaction des demandes de brevet",d:"Présentation de la norme de l’INNORPI par L’Économiste Maghrébin",u:"https://www.leconomistemaghrebin.com/2021/08/30/innorpi-publication-norme-redaction-demandes-brevets-invention/"},
+P:{n:"Code des sociétés commerciales (loi n°2000-93 du 3 novembre 2000)",d:"Texte de référence sur les formes de sociétés. WIPO Lex",u:"https://www.wipo.int/wipolex/fr/legislation/details/8216"},
+Q:{n:"Créer son entreprise en Tunisie : les étapes clés (Tunisie Numérique, 2 juin 2026)",d:"RNE, statuts, enregistrement fiscal, compte bloqué, CNSS, APII (article de presse, non officiel)",u:"https://www.tunisienumerique.com/creer-sa-societe-en-tunisie-ce-que-tout-promoteur-doit-savoir/"},
+R:{n:"Loi n°2019-47 relative à l’amélioration du climat de l’investissement",d:"Modifie notamment l’article 96 du Code des sociétés commerciales",u:"https://rise.esmap.org/data/files/library/tunisia/Renewable%20Energy/Tunisia_Law%20N%C2%B02019-47%20Improvement%20of%20investment%20climate%20-%20Fr.pdf"},
+T:{n:"Guide : créer une entreprise en Tunisie (formes juridiques, capital, délais)",d:"Guide pratique non officiel : à recouper avec le Code des sociétés commerciales",u:"https://africarrieres.com/tunisie/fr/guide/employeur-entreprise/creer-entreprise"}};
+const R={
+societe:{n:"Création d’entreprise",ic:"🏢",c:"#f29e02",tag:"Choisir sa forme (SUARL, SARL, SA…) et créer sa société",qui:"RNE (Registre national des entreprises), administration fiscale, banque, CNSS ; APII pour les secteurs réglementés",loi:"Code des sociétés commerciales (loi n°2000-93 du 3 novembre 2000) ; loi n°2018-52 du 29 octobre 2018 (RNE)",duree:"Fixée par les statuts de la société",quoi:"Une société commerciale qui a la personnalité juridique après son immatriculation au RNE.",non:"La société ne protège ni ton idée, ni ton invention, ni ton nom comme marque.",ch:[["SUARL","1 associé · capital minimum indicatif 1 000 TND"],["SARL","2 à 50 associés · capital minimum indicatif 1 000 TND"],["SA","7 actionnaires minimum · capital minimum indicatif 5 000 TND (non cotée)"],["Délais indicatifs","SARL/SUARL 15 à 30 jours · SA 30 à 45 jours"]],docs:["Statuts","Attestation bancaire de dépôt du capital","Statuts enregistrés à l’administration fiscale","Déclaration d’existence fiscale"],pie:["Les minimums de capital sont des repères : vérifie le Code des sociétés commerciales en vigueur.","Une SARL ne peut pas dépasser 50 associés.","Pour le label Startup, la société doit être commerciale et plus des 2/3 du capital doivent être bien répartis.","Secteurs réglementés : autorisations préalables, avec l’appui de l’APII."],src:["P","Q","R","T"]},
+startup:{n:"Label Startup",ic:"🚀",c:"#7b5cd6",tag:"Statut officiel et avantages pour une société innovante",
+ qui:"Ministère chargé de l’économie numérique (Direction de l’économie numérique) et comité de labélisation, via le portail des Startups",
+ loi:"Loi n°2018-20 du 17 avril 2018 ; décret n°2018-840 du 11 octobre 2018",
+ duree:"Pas de durée fixe dans nos documents : le label est retiré si les conditions ou obligations ne sont plus respectées",
+ quoi:"Une société commerciale innovante à fort potentiel de croissance. Le label ouvre des avantages : congé de création, bourse, exonérations, compte en devises, prise en charge des brevets.",
+ non:"Le label ne protège ni ton idée, ni ton nom, ni ton produit. Il faut un brevet, une marque ou le droit d’auteur pour cela.",
+ proc:["Inscris-toi sur le portail des Startups et remplis le formulaire en ligne|Innovation, facteurs différenciants, potentiel de croissance, équipe, prix et brevets.","Dépose pendant une session ouverte|100 TD à la soumission. Une seule demande tous les 6 mois.","Examen de ton dossier|Vérification des documents et des conditions : 8 ans maximum, 100 salariés, 15 M TND de bilan et de chiffre d’affaires, plus de 2/3 du capital bien réparti.","Reviewing par le comité|Concept, business model, pitch et démo. Le POC est exigé au minimum. Le comité t’auditionne.","Label avec au moins 5 avis favorables|Réponse sous 30 jours. Sans réponse après 60 jours, avis favorable."],
+ proc2:["Inscris-toi sur le portail des Startups et remplis le formulaire en ligne|Tu peux préparer ton dossier à tout moment.","Dépose pendant une session ouverte|100 TD à la soumission. Une seule demande tous les 6 mois.","Reviewing par le comité|Concept, business model, pitch et démo. Le POC est exigé au minimum.","Pré-Label avec au moins 5 avis favorables|Valable 6 mois.","Crée ta société sous 6 mois et obtiens le label|Complète le dossier : registre de commerce et carte fiscale, statuts et registre des actionnaires, attestation CNSS, états financiers. Réponse sous 3 jours."],
+ ch:[["Droit de candidature","100 TD"],["Réponse du comité","30 jours (60 jours sans réponse = favorable)"],["Avis favorables requis","5 sur 9 membres"],["Pré-Label","6 mois pour créer la société"],["Objectif à 3 ans","10 employés et 300 000 TND"],["Objectif à 5 ans","30 employés et 1 M TND"]],
+ docs:["Extrait du registre de commerce","Carte d’identification fiscale","Statuts","Registre des actionnaires","Attestation CNSS + liste nominative des salariés","États financiers de l’année précédente"],
+ pie:["Le comité juge l’innovation et le potentiel de croissance, pas seulement les chiffres.","Après le label : états financiers avant le 31 mars, changement à notifier sous 1 mois.","Si le label est retiré, tu perds aussi congé, bourse et compte en devises.","Levée de fonds auprès d’un investisseur conventionné : label octroyé en 3 jours."],
+ src:["A","B","C"]},
+brevet:{n:"Brevet d’invention",ic:"🔧",c:"#e4572e",tag:"Protège une invention technique (produit ou procédé)",
+ qui:"INNORPI (organisme chargé de la propriété industrielle)",loi:"Loi n°2000-84 du 24 août 2000",duree:"20 ans à compter du dépôt, avec annuités à payer chaque année",
+ quoi:"Une invention nouvelle, qui n’est pas évidente et qui a une application industrielle. Droit exclusif de fabriquer, vendre, utiliser et importer.",
+ non:"Découvertes et théories scientifiques, méthodes mathématiques, jeux, activités économiques, logiciels en tant que tels, présentations d’informations, créations ornementales.",
+ proc:["Vérifie nouveauté, activité inventive et application industrielle|Ne divulgue pas ton invention avant le dépôt.","Prépare le dossier|Description, revendications, dessins si besoin, abrégé, requête.","Dépose à l’INNORPI et paie|Arabe, français ou anglais. Dépôt et première annuité : 167,600 TND TTC.","Examen de forme puis de fond|3 mois pour répondre à chaque notification.","Publication dans les 18 mois|Puis 2 mois pendant lesquels un tiers peut contester en justice.","Délivrance du brevet|Il prend effet à la date du dépôt. Sans garantie de l’État.","Paie les annuités chaque année|6 mois de grâce avec redevance de retard, sinon déchéance."],
+ ch:[["Durée","20 ans"],["Dépôt + 1re annuité","167,600 TND TTC"],["Annuités 2 à 5","60,500 TND TTC"],["Annuités 6 à 10","155,700 TND TTC"],["Annuités 11 à 15","316,350 TND TTC"],["Annuités 16 à 20","596,400 TND TTC"],["Recours","1 mois après notification"]],
+ docs:["Requête (formulaire)","Description (2 exemplaires)","Revendications (2 exemplaires)","Dessins (si nécessaires)","Abrégé descriptif","Pouvoir du mandataire (si besoin)"],
+ pie:["Une divulgation avant le dépôt peut faire perdre la nouveauté.","Les montants des annuités sont donnés par tranche : confirme le calcul auprès de l’INNORPI.","Obligation d’exploiter : 4 ans après le dépôt ou 3 ans après la délivrance (le plus long).","Invention d’un salarié : elle peut appartenir à l’employeur selon ses fonctions.","Startup labellisée : le ministère peut prendre en charge le dépôt et les frais d’enregistrement."],
+ src:["D","E","L","O","A"]},
+auteur:{n:"Droit d’auteur",ic:"🎨",c:"#1b8aa6",tag:"Protège une œuvre originale dès sa création",
+ qui:"OTDAV (Organisme tunisien de protection des droits d’auteur), sous tutelle du ministère de la Culture",loi:"Loi n°94-36 du 24 février 1994, modifiée par la loi n°2009-33 du 23 juin 2009",
+ duree:"Vie de l’auteur + 50 ans (texte de 1994 : 25 ans pour les photographies et les logiciels, à vérifier après la réforme de 2009)",
+ quoi:"Toute œuvre originale littéraire, scientifique ou artistique : livres, musique, photos, films, dessins, architecture, logiciels, œuvres numériques, et le titre de l’œuvre. La protection naît du seul fait de la création.",
+ non:"Les idées en elles-mêmes : seule leur expression est protégée.",
+ proc:["Crée une œuvre originale|Aucune formalité n’est obligatoire : la protection est automatique.","Date ta création|L’OTDAV propose un service de dépôt volontaire des œuvres, utile pour prouver la date.","Indique ton nom sur l’œuvre|C’est ton droit de paternité. Personne ne peut la modifier sans ton accord écrit.","Autorise l’exploitation par contrat écrit|Il précise qui exploite, comment, pour combien de temps et la rémunération.","Agis en cas d’atteinte|Dommages-intérêts, amende de 500 à 5 000 dinars pour certaines infractions, jusqu’à 10 000 dinars et 1 à 6 mois de prison en cas de récidive."],
+ ch:[["Formalité obligatoire","Aucune"],["Dépôt volontaire","Auprès de l’OTDAV"],["Durée générale","Vie + 50 ans"],["Contrat de cession","Écrit obligatoire"]],
+ docs:["Fichier source daté de l’œuvre","Dépôt volontaire à l’OTDAV","Contrat écrit de cession ou d’autorisation"],
+ pie:["Un logiciel créé par un salarié dans le cadre de ses fonctions appartient à l’employeur, sauf contrat contraire.","La cession globale d’œuvres non encore réalisées est nulle.","Ne protège pas le fonctionnement technique : pour cela, voir le brevet.","Une idée sans expression concrète n’est pas protégée."],
+ src:["F","M","G"]},
+marque:{n:"Marque",ic:"🏷️",c:"#2e9e5b",tag:"Protège un nom, un logo ou un slogan",
+ qui:"INNORPI",loi:"Loi n°2001-36 du 17 avril 2001, modifiée par la loi n°2007-50 du 23 juillet 2007",duree:"10 ans, renouvelable indéfiniment",
+ quoi:"Un signe visible qui distingue tes produits ou services de ceux des autres : nom, logo, slogan.",
+ non:"Une idée de produit, ou un signe trop proche d’une marque déjà enregistrée.",
+ proc:["Choisis ton signe et vérifie qu’il n’est pas déjà pris|Conseil : demande une recherche à l’INNORPI avant de déposer.","Dépose la demande à l’INNORPI|Un dépôt ne porte que sur une seule marque. Redevances fixées par décret.","Vérification et récépissé|L’INNORPI vérifie le dépôt et te remet un récépissé.","Publication au bulletin officiel|Dans un délai maximum de 12 mois à partir du dépôt.","Période d’opposition|Un tiers peut s’opposer. L’INNORPI tente d’abord une conciliation.","Enregistrement|Inscription au registre national des marques, effet à compter de la date de dépôt.","Renouvelle tous les 10 ans|Le renouvellement est possible indéfiniment."],
+ ch:[["Durée","10 ans"],["Renouvellement","Indéfini"],["Publication","12 mois maximum"],["Coûts indicatifs (INPI 2025)","Dépôt 595 TND · classe en plus 119 TND · publication 96 TND · renouvellement 774 TND"]],
+ docs:["Demande d’enregistrement","Modèle de la marque","Produits et services concernés","Pouvoir du mandataire (si besoin)","Justificatif de paiement"],
+ pie:["Un dépôt ne peut porter que sur une seule marque.","Pense au renouvellement avant la fin des 10 ans.","Une opposition peut retarder l’enregistrement.","Ne protège pas ton idée, seulement le signe."],
+ src:["H","I","L","G"]},
+dessin:{n:"Dessin et modèle industriel",ic:"📐",c:"#d6457f",tag:"Protège l’apparence d’un produit",
+ qui:"INNORPI",loi:"Loi n°2001-21 du 6 février 2001",duree:"5, 10 ou 15 ans au choix (15 ans maximum)",
+ quoi:"L’aspect extérieur d’un produit : forme, lignes, couleurs, motifs.",non:"Le fonctionnement technique (brevet) et le nom (marque).",
+ proc:["Vérifie la nouveauté et le caractère propre|L’INNORPI ne fait pas d’examen au fond : cette vérification t’incombe.","Prépare les reproductions|Images claires du dessin ou modèle.","Dépose à l’INNORPI|Une redevance selon le nombre de dessins et la durée choisie.","Choisis la durée|5, 10 ou 15 ans, avec possibilité de prolonger jusqu’à 15 ans.","Inscription au registre national|Les dessins et modèles ne sont protégés que s’ils sont déposés."],
+ ch:[["Durée au choix","5, 10 ou 15 ans"],["Protection","Seulement si déposé"],["Coûts indicatifs (INPI 2025)","132 TND (5 ans) · 142 TND (10 ans) · 154 TND (15 ans)"]],
+ docs:["Déclaration de dépôt","Reproductions du dessin ou modèle","Pouvoir du mandataire (si besoin)"],
+ pie:["Pas de protection légale sans dépôt.","Pas d’examen de fond : tu es responsable de la nouveauté.","Prolonge avant la fin si tu as choisi 5 ou 10 ans."],
+ src:["J","K","L","G"]}};
+const IDS=["societe","startup","brevet","auteur","marque","dessin"];
+const KW={brevet:["invention","inventer","procede","dispositif","machine","capteur","appareil","technique","technologie","brevet","fabrication","mecanisme","prototype","systeme","moteur","batterie","circuit","outil","materiel"],
+auteur:["application","appli","logiciel","code","site","jeu","musique","chanson","livre","article","video","film","photo","illustration","contenu","podcast","texte","script","plateforme","blog","formation","cours","ebook","graphisme","logiciel"],
+marque:["nom","marque","logo","slogan","brand","enseigne","identite","produit","vente","vendre","boutique","commerce","service","clients"],
+dessin:["design","forme","emballage","aspect","apparence","meuble","bouteille","motif","packaging","mode","bijou","vetement","decor","esthetique","couleur","objet"],
+startup:["startup","entreprise","societe","plateforme","marketplace","saas","fintech","levee","investisseur","scalable","innovant","croissance","application","appli","business","marche","digital","ia","intelligence"],
+societe:["societe","entreprise","sarl","suarl","creer","creation","associe","capital","statuts","immatricul","juridique","gerant","fondateur","lancer"]};
+const TAGS=[["brevet","🔧 Une solution technique nouvelle"],["auteur","🎨 Une œuvre (texte, code, musique, vidéo…)"],["marque","🏷️ Un nom ou un logo"],["dessin","📐 Un design de produit"],["startup","🚀 Une entreprise innovante"],["societe","🏢 Créer une société"]];
+const EXS=["Une application mobile qui connecte les agriculteurs tunisiens aux acheteurs, avec un tableau de bord et une plateforme web.","Un capteur low-cost qui mesure l’humidité du sol et un procédé de fabrication pour réduire son coût.","Une marque de vêtements avec un nom, un logo et des motifs inspirés de l’artisanat tunisien.","Une bouteille d’huile d’olive avec une forme originale et un emballage design."];
+/* ===== ANALYSE LOCALE ===== */
+const norm=s=>s.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
+let sel=new Set(),lastIdea="";
+function analyze(text,chips){const t=" "+norm(text).replace(/[^a-z0-9 ]/g," ")+" ",hits={},sc={};
+ IDS.forEach(id=>{const h=KW[id].filter(k=>t.includes(" "+k)).filter((k,i,a)=>a.indexOf(k)===i);hits[id]=h;const raw=h.length*2+(chips.has(id)?5:0);sc[id]=raw>0?Math.min(96,28+raw*9):(id==="marque"||id==="startup"||id==="societe"?18:8)});
+ const recs=IDS.map(id=>({id,score:sc[id],why:why(id,hits[id],chips.has(id))})).sort((a,b)=>b.score-a.score);
+ const has=w=>hits.auteur.some(k=>["application","appli","logiciel","code","site","jeu","plateforme"].includes(k));
+ const alerts=[];
+ if(has()&&sc.brevet>=36)alerts.push("Un logiciel en tant que tel n’est pas brevetable (loi 2000-84, art. 2) : il relève du droit d’auteur. Un brevet peut viser une solution technique, comme un capteur ou un procédé.");
+ if(sc.auteur>=36)alerts.push("Le droit d’auteur protège l’expression de ton idée (code, texte, design graphique), pas l’idée elle-même.");
+ if(sc.brevet>=36||sc.dessin>=36)alerts.push("Ne rends pas ton invention ou ton design publics avant le dépôt : tu pourrais perdre la nouveauté.");
+ if(sc.startup>=36&&sc.brevet>=36)alerts.push("Une startup labellisée peut demander la prise en charge de ses frais de brevet par le ministère.");
+ alerts.push("Si tu es salarié, vérifie qui détient les droits : un logiciel ou une invention faite dans le cadre de ton travail peut appartenir à ton employeur.");
+ if(text.trim().length<25)alerts.unshift("Ton texte est court : ajoute des détails (ce que ça fait, pour qui, ce qui est nouveau) pour une analyse plus fiable.");
+ const ord=[];const g=id=>recs.find(r=>r.id===id).score>=35;
+ if(g("auteur"))ord.push(["auteur","Garde une version datée de ton œuvre ou de ton code","Le dépôt volontaire à l’OTDAV permet de prouver la date de création."]);
+ if(g("brevet"))ord.push(["brevet","Dépose le brevet avant toute divulgation","Vérifie la nouveauté, prépare description et revendications, dépose à l’INNORPI."]);
+ if(g("dessin"))ord.push(["dessin","Dépose le dessin ou modèle avant de commercialiser","Choisis une durée de 5, 10 ou 15 ans."]);ord.push(["societe","Choisis ta forme juridique et crée ta société","SUARL si tu es seul, SARL de 2 à 50 associés, SA à partir de 7 actionnaires."]);
+ if(g("startup"))ord.push(["startup","Prépare ton dossier de label Startup","POC, pitch et démo. Sans société, commence par un Pré-Label de 6 mois."]);
+ ord.push(["marque","Dépose ta marque une fois ton nom choisi","Vérifie qu’il n’est pas déjà pris, puis dépose à l’INNORPI."]);
+ if(g("startup"))ord.push(["startup","Après le label, active tes avantages","Compte en devises, exonérations, congé et bourse, prise en charge des brevets."]);
+ return{recs,alerts,ord,qs:[]}}
+function why(id,h,chip){const k=h.slice(0,3).join(", ");const base={startup:"Ton projet ressemble à une entreprise innovante à croissance rapide.",brevet:"Ton idée semble contenir une solution technique.",auteur:"Ton idée contient du contenu ou du logiciel, protégé par le droit d’auteur.",marque:"Tu auras besoin d’un nom ou d’un logo pour vendre.",dessin:"L’apparence de ton produit peut être protégée.",societe:"Pour vendre, signer des contrats ou recruter, il te faudra une société (SUARL, SARL ou SA)."}[id];
+ return base+(k?" Mots repérés : "+k+".":"")+(chip?" Tu l’as coché.":"")}
+/* ===== ÉTAPES DE CHAQUE DÉMARCHE ===== */
+const S={
+startup:{i:"Découvrez les {n} étapes à suivre pour obtenir votre label et rejoindre la galaxie des startups en Tunisie.",v:[
+{k:"poc",l:"J’ai un POC mais l’entreprise n’est pas encore créée",steps:[
+{t:"Préparation",b:["Inscrivez-vous via le portail de la startup","Remplissez le formulaire de demande en ligne","Téléchargez les documents juridiques connexes"],nb:"Le formulaire de candidature est accessible à tout moment et le candidat peut préparer son dossier à tout moment."},
+{t:"Soumission",b:["La soumission se fait uniquement lorsqu’une session de labellisation est ouverte","La soumission se fait en ligne via le portail","Un droit de candidature de 100 TD est payable au moment de la soumission","Le candidat ne peut soumettre qu’une seule demande tous les 6 mois"]},
+{t:"Reviewing",b:["Exploration des dossiers : concept, business model, pitch et démo du produit","Évaluation de l’innovation et de l’évolutivité","Vote (accepté, rejeté ou appelé pour un pitch)"],nb:"Le POC est une exigence minimale dans l’évaluation du dossier.",plus:"Le comité compte 9 membres. Il ne peut donner un avis favorable qu’après avoir auditionné le candidat. Réponse sous 30 jours maximum ; sans réponse après 60 jours, la demande est réputée favorable."},
+{t:"Pré-Label",b:["Tout projet ayant obtenu un minimum de 5 avis favorables obtient le Pré-Label"],plus:"Le Pré-Label est accordé par décision du ministre sur avis conforme du comité. Un salarié peut créer sa société : son employeur ne peut pas s’y opposer."},
+{t:"Labellisation",b:["Vous avez maintenant jusqu’à 6 mois pour créer l’entreprise et obtenir le label"],plus:"Constituez la société en respectant les conditions 1, 2 et 3 (8 ans maximum, 100 salariés, 15 M TND de bilan et de chiffre d’affaires, plus de 2/3 du capital bien réparti). Complétez le dossier sur le portail avant la fin des 6 mois : registre de commerce et carte fiscale, statuts et registre des actionnaires, attestation CNSS avec liste des salariés, états financiers de l’année précédente. Réponse sous 3 jours. Sinon le Pré-Label devient caduc."}]},
+{k:"soc",l:"J’ai déjà créé mon entreprise",steps:[
+{t:"Préparation",b:["Inscrivez-vous via le portail de la startup","Remplissez le formulaire de demande en ligne","Téléchargez les documents juridiques connexes"],nb:"Le formulaire de candidature est accessible à tout moment et le candidat peut préparer son dossier à tout moment.",plus:"Documents : extrait du registre de commerce et carte d’identification fiscale, statuts et registre des actionnaires, attestation CNSS avec liste nominative des salariés, états financiers de l’année précédente."},
+{t:"Soumission",b:["La soumission se fait uniquement lorsqu’une session de labellisation est ouverte","La soumission se fait en ligne via le portail","Un droit de candidature de 100 TD est payable au moment de la soumission","Le candidat ne peut soumettre qu’une seule demande tous les 6 mois"]},
+{t:"Examen",b:["Vérification des documents soumis","Vérification de l’éligibilité pour les 3 premiers critères"],plus:"Critère 1 : 8 ans maximum d’existence. Critère 2 : 100 salariés, 15 M TND de total bilan et 15 M TND de chiffre d’affaires maximum. Critère 3 : plus de 2/3 du capital détenu par des personnes physiques, fonds d’investissement ou startups étrangères."},
+{t:"Reviewing",b:["Exploration des dossiers : concept, business model, pitch et démo du produit","Évaluation de l’innovation et de l’évolutivité","Vote (accepté, rejeté ou appelé pour un pitch)"],nb:"Le POC est une exigence minimale dans l’évaluation du dossier.",plus:"Le comité doit auditionner le candidat avant tout avis favorable."},
+{t:"Labellisation",b:["Tout projet ayant obtenu un minimum de 5 avis favorables obtient le Label"],plus:"Réponse sous 30 jours maximum ; sans réponse après 60 jours, avis favorable. Raccourci : si vous avez levé des fonds auprès d’un investisseur ayant une convention avec le ministère, les critères 4 et 5 sont réputés remplis et le label est octroyé en 3 jours."}]},
+{k:"ap",l:"Après le label : avantages et obligations",i:"Découvrez les {n} étapes à connaître après l’obtention du label : avantages et obligations.",steps:[
+{t:"Garder la décision d’octroi",b:["La décision d’octroi du label est publiée sur le portail des Startups","Gardez-en une copie en cours de validité : elle est exigée pour le compte en devises et la carte technologique"]},
+{t:"Congé pour création de startup",b:["1 an, renouvelable une seule fois, pour 3 fondateurs-actionnaires au plus, employés à plein-temps","Conditions : label obtenu, 3 ans d’ancienneté, demande sur le portail dans le mois suivant l’obtention du label","Autorisation écrite préalable si l’employeur privé a moins de 100 salariés","Vous gardez votre lien avec l’employeur, sans rémunération, et pouvez réintégrer votre poste à la fin du congé"],nb:"L’employeur public ou privé ne peut pas s’opposer à votre départ."},
+{t:"Bourse de startup",b:["12 mois, pour 3 fondateurs-actionnaires au plus, employés à plein-temps","Salarié : entre 1 000 et 5 000 dinars net par mois selon le revenu moyen des 12 derniers mois","Non-salarié : 1 000 dinars net par mois","Demande sur le portail dans le mois suivant le label, sans dépasser 1 an après la constitution de la société"],plus:"Pas de bourse si vous en avez bénéficié dans les 3 dernières années. Réponse sous 15 jours ; le versement est assuré par l’agence nationale de l’emploi et du travail indépendant."},
+{t:"Brevets et programmes d’emploi",b:["Le ministère prend en charge le dépôt et les frais d’enregistrement des brevets au niveau national, et international selon les ressources","Demande via le portail avec les pièces du brevet et un devis","Un jeune diplômé qui crée une startup garde son droit aux programmes d’emploi pendant 3 ans (par exemple le SIVP)"]},
+{t:"Exonérations",b:["Exonération d’impôt sur les sociétés jusqu’à la labellisation","Prise en charge par l’État des cotisations patronales et salariales de sécurité sociale (CNSS) jusqu’à la labellisation","Pour les cotisations : dossier déposé sur le portail, transmis à l’agence nationale de l’emploi et du travail indépendant"],nb:"Votre cours dit « jusqu’à la labellisation » ; le diaporama du ministère dit « pendant la durée de validité du label ». Vérifiez auprès du ministère."},
+{t:"Compte en devises et carte technologique",b:["Compte spécial en devises auprès d’un intermédiaire agréé, alimenté librement (capital, quasi-fonds propres, exportations)","Gestion libre des avoirs : biens matériels et immatériels, filiales à l’étranger, parts dans des sociétés étrangères","Carte technologique internationale : plafond annuel de 100 000 DT au lieu de 10 000 DT","Présentez la décision d’octroi du label à la banque"],nb:"Le compte doit être clôturé si le label est retiré ou expire."},
+{t:"Statut douanier, homologation et marchés publics",b:["Toute startup est opérateur économique agréé au sens du code des douanes","Dispense des procédures d’homologation et de contrôle technique du CERT et de l’ANCE à l’importation (selon le cours)","Les startups sont des petites entreprises : un acheteur public réserve 20 % de ses marchés aux petites entreprises (décret 2014-1039, art. 20, selon le cours)"]},
+{t:"Avantages pour les investisseurs",b:["Déduction totale des revenus ou bénéfices réinvestis dans le capital d’une startup, dans la limite du revenu ou bénéfice imposable","Exonération de l’impôt sur la plus-value de cession des titres","Plusieurs émissions d’obligations convertibles en actions, quel que soit le délai d’option","Choix libre du commissaire aux apports pour un apport en nature","Fonds de garantie : garantit les participations des investisseurs, uniquement en cas de liquidation amiable (30 % selon le cours), géré par la SOTUGAR, non cumulable avec le Fonds national de garantie"]},
+{t:"Respecter ses obligations",b:["À 3 ans : au moins 10 employés et 300 000 dinars de chiffre d’affaires ou de total bilan","À 5 ans : au moins 30 employés et 1 million de dinars","Tenir une comptabilité et transmettre les états financiers avant le 31 mars de l’année suivante","Notifier tout changement des conditions du label dans un délai d’un mois"]},
+{t:"Éviter le retrait du label",b:["Avertissement électronique : 1 mois pour vous mettre en conformité","Puis questionnaire électronique : 15 jours pour répondre, avec convocation possible devant le comité","Avis conforme du comité (au moins 5 membres), puis décision du ministre notifiée par voie électronique"],nb:"En cas de retrait : fin de la bourse, déchéance du congé, clôture du compte en devises."}]}]},
+brevet:{i:"Découvrez les {n} étapes à suivre pour obtenir et garder votre brevet d’invention en Tunisie.",v:[{k:"b",l:"Premier dépôt en Tunisie",steps:[
+{t:"Vérifier que votre invention est brevetable",b:["Elle doit être nouvelle : absente de l’état de la technique avant le dépôt","Elle doit impliquer une activité inventive : non évidente pour un homme du métier","Elle doit avoir une application industrielle (industrie ou agriculture)","Elle ne doit pas être exclue : théories scientifiques, méthodes mathématiques, jeux, activités économiques, logiciels en tant que tels, variétés végétales, races animales","Faites une recherche d’antériorités : l’INNORPI ne vérifie ni la nouveauté, ni l’activité inventive"],nb:"Ne divulguez pas votre invention avant le dépôt."},
+{t:"Préparer le dossier",b:["Une requête : titre, nom et adresse du déposant, nom de l’inventeur","Une description en double exemplaire : problème, solution, mode de réalisation","Des revendications en double exemplaire : éléments de nouveauté et étendue de la protection","Des dessins si nécessaires","Un abrégé descriptif"],nb:"Une demande ne porte que sur une seule invention, ou sur plusieurs inventions liées par un même concept inventif.",plus:"La norme NT 121.08 (2021) de l’INNORPI guide la préparation de la demande : recherche d’antériorité, rédaction des revendications et des dessins."},
+{t:"Déposer et payer",b:["Dépôt au siège de l’INNORPI à Tunis ou dans l’un de ses bureaux régionaux, par écrit, en arabe, en français ou en anglais","Dépôt et première annuité : 167,600 TND TTC","À partir de la 11e revendication : 36,100 TND TTC par revendication","Un déposant domicilié à l’étranger doit avoir un mandataire en Tunisie (pouvoir sous seing privé)"],plus:"Priorité d’un dépôt étranger : déclaration écrite (date, pays, déposant), copie certifiée de la demande antérieure sous 3 mois, redevance de priorité de 36,100 TND TTC. Voies internationales : demande PCT (adhésion de la Tunisie en 2001) ou brevet européen validé en Tunisie. La fiche INPI 2025 indique des montants proches : dépôt 167 TND, priorité 35 TND, annuités de 59 à 590 TND."},
+{t:"Examen de la demande",b:["Examen de forme : 3 mois pour combler les insuffisances","Examen de fond prévu par la loi : l’objet, la description et les revendications sont vérifiés","3 mois pour modifier ou répondre après chaque notification","Un rejet est motivé et notifié par envoi recommandé"],nb:"En pratique, l’INNORPI ne vérifie ni la nouveauté, ni l’activité inventive des demandes nationales : le brevet est délivré aux risques du demandeur (fiche INPI 2025)."},
+{t:"Publication et contestation",b:["Mention du dépôt publiée au bulletin officiel de l’INNORPI dans les 18 mois","Pendant 2 mois, une personne peut intenter une action en justice (brevetabilité ou propriété)","Cette action suspend la délivrance jusqu’au jugement définitif"]},
+{t:"Délivrance du brevet",b:["Brevet délivré par décision du représentant légal de l’INNORPI","Il est notifié, inscrit au registre national des brevets et publié","Il prend effet à la date du dépôt","Recours devant le tribunal dans le mois suivant la notification d’un rejet"],nb:"Le brevet est délivré sans garantie de l’État sur la nouveauté ni le mérite de l’invention."},
+{t:"Maintenir et exploiter",b:["Paye une annuité chaque année, au plus tard le dernier jour du mois anniversaire du dépôt","Annuités 2 à 5 : 60,500 · 6 à 10 : 155,700 · 11 à 15 : 316,350 · 16 à 20 : 596,400 TND TTC","Retard : 6 mois de grâce avec redevance de retard","Exploite l’invention dans les 4 ans du dépôt ou 3 ans de la délivrance (le plus long)"],nb:"Sans paiement d’une annuité, tu perds tous tes droits (restauration possible sous 3 mois avec excuse légitime).",plus:"Startup labellisée : le ministère peut prendre en charge le dépôt et les frais d’enregistrement du brevet. Demande via le portail des Startups avec les pièces et un devis."}]},
+{k:"p",l:"J’ai déjà déposé à l’étranger",steps:[
+{t:"Vérifier le délai de priorité",b:["La priorité d’un premier dépôt fait dans un pays membre de l’Union de Paris ou de l’OMC peut être revendiquée","Délai habituel : 12 mois à compter du premier dépôt (fiche INPI 2025)","Tous les délais courent à partir de la date de priorité la plus ancienne"],nb:"Respectez le délai : au-delà, vous perdez le droit de priorité."},
+{t:"Préparer la demande tunisienne",b:["Requête, description et revendications en double exemplaire, dessins si nécessaires, abrégé","Rédigés en arabe, en français ou en anglais : prévoyez la traduction de votre demande étrangère"]},
+{t:"Déclarer la priorité",b:["Déclaration écrite : date de dépôt, pays et nom du déposant","Redevance de priorité : 36,100 TND TTC","Plusieurs priorités possibles, même de pays différents"],nb:"La priorité ne couvre que les éléments de la demande pour lesquels elle est revendiquée."},
+{t:"Déposer à l’INNORPI via un mandataire",b:["Un mandataire établi en Tunisie est obligatoire si vous êtes domicilié à l’étranger","Pouvoir sous seing privé joint à la demande","Dépôt et première annuité : 167,600 TND TTC"],plus:"Autres voies : entrée en phase nationale d’une demande PCT (adhésion de la Tunisie en 2001) ou validation d’un brevet européen en Tunisie (accord de 2017)."},
+{t:"Fournir la copie certifiée",b:["Copie de la demande antérieure certifiée conforme par l’office du pays d’origine","Avec sa traduction dans la langue de la demande","À produire dans les 3 mois suivant le dépôt, sous peine de déchéance du droit de priorité"]},
+{t:"Examen, publication et délivrance",b:["Examen de forme : 3 mois pour combler les insuffisances","Publication au bulletin officiel dans les 18 mois, puis 2 mois pour une éventuelle contestation en justice","Délivrance : le brevet prend effet à la date du dépôt"]},
+{t:"Maintenir et exploiter",b:["Annuités à payer chaque année (59 à 590 TND selon la fiche INPI 2025)","Exploitation de l’invention dans les 4 ans du dépôt ou 3 ans de la délivrance (le plus long)"]}]}]},
+auteur:{i:"Découvrez les {n} étapes à suivre pour protéger et exploiter votre œuvre en Tunisie.",v:[{k:"a",l:"J’ai créé l’œuvre seul",steps:[
+{t:"Créer une œuvre originale",b:["Livres, musique, photos, films, dessins, architecture, logiciels et œuvres numériques sont protégés","Le titre de l’œuvre est aussi protégé","Seule l’expression est protégée, pas l’idée"],nb:"La protection naît du seul fait de la création : aucune formalité n’est obligatoire."},
+{t:"Prouver la date de création",b:["Garde des fichiers sources datés et des brouillons","L’OTDAV propose un service de dépôt volontaire des œuvres, qui permet de dater la création","Remplissez la demande de dépôt des œuvres de l’OTDAV (formulaire disponible en arabe et en français)","L’OTDAV délivre une attestation de dépôt de l’œuvre"],nb:"Le dépôt à l’OTDAV est volontaire, pas obligatoire.",plus:"OTDAV : 7, avenue Mohamed Melki, Tunis · otdav@otdav.tn · www.otdav.tn"},
+{t:"Identifier l’auteur et les droits",b:["L’auteur est celui sous le nom duquel l’œuvre est divulguée, sauf preuve contraire","Œuvre créée à plusieurs : le droit appartient à tous les auteurs","Œuvre d’un agent dans le cadre de ses fonctions : le droit lui revient, sauf contrat contraire","Logiciel créé par un salarié dans ses fonctions : il appartient à l’employeur, sauf stipulation contraire"]},
+{t:"Autoriser l’exploitation",b:["Toute exploitation par un tiers exige une autorisation préalable par contrat écrit","Le contrat précise : le responsable, le mode d’exploitation, la durée et la rémunération","La cession totale ou partielle du droit d’auteur est licite","La cession globale d’œuvres non encore réalisées est nulle"],plus:"Droits moraux : paternité, pseudonyme, opposition à toute modification, droit de repentir."},
+{t:"Gérer ses redevances avec l’OTDAV",b:["L’OTDAV fixe les conditions d’exploitation des œuvres et gère la perception et la répartition des redevances","Il existe un formulaire d’adhésion à l’OTDAV pour les personnes physiques"],nb:"Renseignez-vous auprès de l’OTDAV sur les conditions d’adhésion."},
+{t:"Défendre ses droits",b:["Toute atteinte donne droit à des dommages-intérêts fixés par le tribunal","Certaines infractions : amende de 500 à 5 000 dinars","Récidive : jusqu’à 10 000 dinars et 1 à 6 mois de prison","Confiscation ou destruction des copies possible"],nb:"Durée : vie de l’auteur + 50 ans pour les droits patrimoniaux (fiche INPI 2025). Le texte de 1994 prévoyait 25 ans pour les photographies et les logiciels : à vérifier après la réforme de 2009."}]},
+{k:"t",l:"Création en équipe ou dans le cadre d’un emploi",steps:[
+{t:"Identifier qui détient les droits",b:["Œuvre créée à plusieurs : le droit appartient à tous les auteurs","Œuvre d’un agent dans le cadre de ses fonctions : le droit lui revient, sauf contrat contraire","Logiciel créé par un salarié dans ses fonctions : il appartient à l’employeur, sauf stipulation contraire"]},
+{t:"Écrire un accord clair",b:["Précisez par écrit qui détient les droits, qui peut exploiter l’œuvre et comment","Mentionnez le nom de chaque auteur sur l’œuvre","La cession globale d’œuvres non encore réalisées est nulle"]},
+{t:"Prouver la date de création",b:["Garde des fichiers sources datés et des brouillons","Dépôt volontaire à l’OTDAV (formulaire en arabe et en français)","L’OTDAV délivre une attestation de dépôt de l’œuvre"]},
+{t:"Autoriser l’exploitation",b:["Toute exploitation par un tiers exige une autorisation préalable par contrat écrit","Le contrat précise : le responsable, le mode d’exploitation, la durée et la rémunération"]},
+{t:"Défendre ses droits",b:["Toute atteinte donne droit à des dommages-intérêts fixés par le tribunal","Certaines infractions : amende de 500 à 5 000 dinars, jusqu’à 10 000 dinars et 1 à 6 mois de prison en cas de récidive"]}]}]},
+marque:{i:"Découvrez les {n} étapes à suivre pour enregistrer votre marque en Tunisie.",v:[{k:"m",l:"Je suis résident en Tunisie",steps:[
+{t:"Choisir un signe distinctif",b:["Un signe visible : nom, logo, slogan…","Il doit être distinctif, licite et disponible : il distingue vos produits ou services de ceux des autres","Vérifiez qu’il n’est pas identique ou proche d’une marque déjà enregistrée"],nb:"Recherche d’antériorités : possible sur la base TMView, ou à l’INNORPI sur demande (36 TND selon la fiche INPI 2025)."},
+{t:"Préparer la demande",b:["Le modèle de la marque","La liste des produits ou services, par classe","Le pouvoir du mandataire si vous êtes représenté","Un dépôt ne peut porter que sur une seule marque"]},
+{t:"Déposer et payer",b:["Dépôt au siège de l’INNORPI à Tunis ou dans un bureau régional","Redevances de dépôt et d’enregistrement par classe","L’INNORPI note la date et le numéro du dépôt et remet un récépissé"],nb:"Coûts indicatifs de la fiche INPI 2025 (les honoraires d’un mandataire local peuvent s’y ajouter) : dépôt pour une classe 595 TND, classe supplémentaire 119 TND, publication 96 TND, renouvellement 774 TND. Décret n°2001-1934 : valeurs de 2001."},
+{t:"Vérification du dépôt",b:["L’INNORPI vérifie que le dépôt est recevable","En cas de défaut, vous pouvez régulariser, sans étendre la portée de l’enregistrement","Avant la publication, vous pouvez rectifier les erreurs matérielles moyennant redevance"]},
+{t:"Publication",b:["Le dépôt recevable est publié au bulletin officiel de l’INNORPI","Délai maximum : 12 mois à partir du dépôt"]},
+{t:"Période d’opposition",b:["Un tiers peut s’opposer à l’enregistrement, par écrit, dans les 2 mois suivant la publication","L’INNORPI tente une conciliation entre les parties","Une opposition hors délai est irrecevable"]},
+{t:"Enregistrement",b:["Inscription au registre national des marques","L’enregistrement produit ses effets à compter de la date de dépôt","Durée : 10 ans"]},
+{t:"Renouveler la marque",b:["Renouvelez avant la fin des 10 ans","Le renouvellement est possible indéfiniment"],plus:"Toute cession ou licence de marque s’inscrit au registre."}]}]},
+dessin:{i:"Découvrez les {n} étapes à suivre pour protéger l’apparence de votre produit en Tunisie.",v:[{k:"d",l:"Je suis résident en Tunisie",steps:[
+{t:"Vérifier la nouveauté et le caractère propre",b:["Le dessin ou modèle doit être nouveau","Il doit avoir un caractère propre","L’INNORPI ne fait pas d’examen au fond : cette vérification vous incombe"],nb:"Il protège l’apparence (forme, couleurs, motifs), pas le fonctionnement technique."},
+{t:"Préparer le dépôt",b:["Des reproductions claires de chaque dessin ou modèle","Plusieurs dessins peuvent figurer dans la même déclaration","Possibilité d’ajourner la publication des reproductions (redevance)","Le pouvoir du mandataire si besoin"]},
+{t:"Choisir la durée et déposer",b:["Dépôt au siège de l’INNORPI à Tunis ou dans un bureau régional","Durée au choix : 5, 10 ou 15 ans","Redevance de dépôt, puis redevance selon le nombre de dessins et la durée"],nb:"Coûts indicatifs (fiche INPI 2025) : 132 TND pour 5 ans, 142 TND pour 10 ans, 154 TND pour 15 ans. Décret n°2001-1985 : valeurs de 2001."},
+{t:"Inscription au registre",b:["Inscription au registre national des dessins et modèles"],nb:"Les dessins et modèles ne sont protégés que s’ils sont déposés."},
+{t:"Prolonger la protection",b:["Si vous avez choisi 5 ou 10 ans, vous pouvez prolonger sur déclaration","Durée maximale de protection : 15 ans"]}]}]}};
+const MAND={t:"Désigner un mandataire en Tunisie",b:["Obligatoire si vous n’avez ni domicile ni siège en Tunisie","Un pouvoir signé (acte sous seing privé) est joint à la demande","Le pouvoir précise l’étendue du mandat ; plusieurs déposants : un mandataire commun","Les honoraires du mandataire s’ajoutent aux redevances"]};
+["marque","dessin"].forEach(id=>{const v=S[id].v[0];S[id].v.push({k:"e",l:"Je n’ai ni domicile ni siège en Tunisie",steps:[v.steps[0],MAND].concat(v.steps.slice(1))})});
+const CH={startup:[["soc","🏢","J’ai déjà une entreprise","Ma société est créée : je demande le label directement."],["poc","💡","Je n’ai pas encore d’entreprise","J’ai un POC : je demande un Pré-Label, puis je crée ma société."],["ap","🎁","J’ai déjà le label","Avantages et obligations après la labellisation."]],brevet:[["b","🇹🇳","Premier dépôt en Tunisie","Mon invention n’a pas encore été déposée ailleurs."],["p","🌍","J’ai déjà déposé à l’étranger","Je veux revendiquer la priorité de mon premier dépôt."]],auteur:[["a","🧑‍🎨","J’ai créé l’œuvre seul","Je suis l’unique auteur."],["t","👥","Création en équipe ou dans un emploi","Plusieurs auteurs, ou je suis salarié."]],marque:[["m","🇹🇳","Je suis résident en Tunisie","J’ai un domicile ou un siège en Tunisie."],["e","✈️","Je n’ai ni domicile ni siège en Tunisie","Je dois passer par un mandataire."]],dessin:[["d","🇹🇳","Je suis résident en Tunisie","J’ai un domicile ou un siège en Tunisie."],["e","✈️","Je n’ai ni domicile ni siège en Tunisie","Je dois passer par un mandataire."]]};
+const SOC={suarl:{n:"SUARL",l:"SUARL : je me lance seul",cap:"1 000 TND",d:"15 à 30 jours",c:["Un seul associé (personne physique ou morale)","Capital minimum : 1 000 TND","Constituée selon les mêmes formalités que la SARL","Responsabilité limitée aux apports"]},
+sarl:{n:"SARL",l:"SARL : 2 à 50 associés",cap:"1 000 TND",d:"15 à 30 jours",c:["De 2 à 50 associés (art. 93 du Code des sociétés commerciales)","Capital minimum : 1 000 TND, divisé en parts sociales d’au moins 5 TND","Responsabilité limitée aux apports","Parts sociales non librement négociables"]},
+sa:{n:"SA",l:"SA : 7 actionnaires ou plus",cap:"5 000 TND (société non cotée)",d:"30 à 45 jours",c:["Au moins 7 actionnaires pour une société non cotée","Capital minimum : 5 000 TND (société non cotée), 50 000 TND (société cotée)","Actions librement cessibles","Conseil d’administration et assemblée générale obligatoires"]},
+autre:{n:"autre forme",l:"Autre forme (SNC, SCS, SCA)",cap:"selon la forme (SCA : 5 000 TND ; SNC et SCS : pas de minimum)",d:"variable",c:["SNC : au moins 2 associés commerçants, responsables solidairement des dettes, sans capital minimum","SCS : associés commandités et commanditaires, sans capital minimum","SCA : capital minimum de 5 000 TND, commandités et commanditaires"]}};
+const socSteps=k=>{const o=SOC[k];return[
+{t:"Choisir la forme juridique : "+o.n,b:o.c,nb:"Pour viser le label Startup, choisissez une société commerciale : plus des 2/3 du capital doivent être détenus par des personnes physiques, des fonds d’investissement ou des startups étrangères.",plus:"Les minimums de capital sont donnés à titre indicatif : vérifiez le Code des sociétés commerciales en vigueur."},
+{t:"Réserver la dénomination sociale",b:["Réservez le nom de votre société avant de rédiger les statuts","La dénomination mentionne la forme de la société (par exemple SARL ou SUARL) et le capital"]},
+{t:"Rédiger les statuts",b:["Dénomination, objet, siège et durée de la société","Montant du capital et répartition des parts ou actions entre les associés (art. 96 du Code des sociétés commerciales, modifié par la loi n°2019-47)","Mode de direction de la société (gérance ou conseil d’administration selon la forme)"],nb:"Faites relire vos statuts : une SARL constituée en violation des règles de sa forme peut être frappée de nullité (art. 104)."},
+{t:"Déposer le capital en compte bloqué",b:["Ouvrez un compte bancaire au nom de la société en formation","Déposez le capital : minimum "+o.cap,"La banque délivre une attestation de dépôt, indispensable pour la suite","Le compte est activé définitivement après l’immatriculation"]},
+{t:"Enregistrer les statuts",b:["Les statuts sont enregistrés auprès de l’administration fiscale avant toute immatriculation"]},
+{t:"Déclaration d’existence et identifiant fiscal",b:["Obtenez l’identifiant fiscal de la société","Déclarez l’existence de la société à l’administration fiscale","Le régime fiscal (impôt sur les sociétés ou, dans certains cas, impôt sur le revenu) dépend de l’activité et de la forme juridique","TVA si la société y est assujettie"]},
+{t:"Immatriculation au Registre national des entreprises (RNE)",b:["Le RNE (loi n°2018-52 du 29 octobre 2018) est le référentiel officiel d’identification des entreprises","L’immatriculation donne à la société sa personnalité juridique"]},
+{t:"Après l’immatriculation",b:["Affiliez vos salariés à la CNSS dès le premier recrutement","Tenez une comptabilité conforme au Système comptable des entreprises","Secteurs réglementés (industrie, santé, services financiers) : autorisations préalables, avec l’appui de l’APII"],plus:"Délais moyens indicatifs : "+o.d+" (source non officielle). Ensuite, vous pouvez demander le label Startup."}]};
+S.societe={i:"Découvrez les {n} étapes à suivre pour créer votre société en Tunisie.",v:["suarl","sarl","sa","autre"].map(k=>({k,l:SOC[k].l,steps:socSteps(k)}))};
+CH.societe=[["suarl","👤","SUARL","Je me lance seul : un associé unique."],["sarl","👥","SARL","2 à 50 associés : la forme la plus courante."],["sa","🏛️","SA","7 actionnaires minimum, actions librement cessibles."],["autre","📋","Autre forme","SNC, SCS ou SCA."],["aide","🧭","Je ne sais pas encore","Réponds à 2 questions pour être guidé."]];
+function helper(){const el=$("demarche");
+ const view=(t,o,cb)=>{el.innerHTML='<button class="back" id="bk">← Retour au choix</button><h2>🧭 Aide au choix de la forme juridique</h2><h3 style="font-size:21px;margin:16px 0 6px">'+t+'</h3><div class="opts">'+o.map((x,i)=>'<button class="opt" style="--j:'+i+'" data-v="'+x[0]+'"><span class="oi">'+x[1]+"</span><b>"+x[2]+"</b></button>").join("")+"</div>";el.querySelectorAll(".opt").forEach(b=>b.onclick=()=>cb(b.dataset.v));$("bk").onclick=()=>choose("societe");window.scrollTo({top:el.getBoundingClientRect().top+scrollY-70,behavior:"smooth"})};
+ const res=(v,w)=>{const k=v==="1"?"suarl":v==="7"?"sa":"sarl",why={suarl:"Vous êtes seul : la SUARL est faite pour un associé unique, avec les mêmes formalités que la SARL.",sarl:"À 2 associés ou plus (jusqu’à 50), la SARL est la forme la plus courante."+(w==="o"?" Avec des investisseurs, la SA peut devenir plus adaptée si vous atteignez 7 actionnaires, car ses actions sont librement cessibles.":""),sa:"À partir de 7 actionnaires, la SA est la forme prévue : actions librement cessibles, conseil d’administration et assemblée générale."};
+  el.innerHTML='<button class="back" id="bk">← Refaire le test</button><h2>🧭 Forme conseillée : '+SOC[k].n+'</h2><div class="card" style="padding:16px 18px;margin:14px 0"><p style="margin:0">'+why[k]+'</p></div><div class="row"><button class="btn" id="go2">Voir les étapes pour une '+SOC[k].n+'</button></div><p class="ex" style="margin-top:12px">Conseil pédagogique : vérifiez le Code des sociétés commerciales et demandez l’avis d’un expert-comptable ou d’un avocat.</p>';
+  $("go2").onclick=()=>showD("societe",k);$("bk").onclick=()=>helper()};
+ view("Combien de personnes détiendront la société ?",[["1","👤","Une seule personne"],["2","👥","2 à 6 associés"],["7","🏛️","7 personnes ou plus"]],v=>view("Prévoyez-vous des investisseurs ?",[["n","🙂","Non, pas pour l’instant"],["o","💼","Oui, des investisseurs"]],w=>res(v,w)))}
+
+const lv=s=>s>=60?"Très pertinent":s>=35?"Pertinent":"À considérer";
+function show(res,ai){const el=$("resultat");
+ el.innerHTML='<h2>Ton plan d’action</h2><p class="sub">'+(ai?"✨ Analyse approfondie par IA, basée sur les textes de ce guide. ":"Analyse instantanée de ton idée. ")+'Ce n’est pas un avis juridique.</p>'+(res.resume?'<div class="card" style="padding:14px 16px;margin-bottom:14px">'+res.resume+'</div>':"")+
+ res.recs.map((r,i)=>{const d=R[r.id];return'<div class="card rec rv" style="--c:'+d.c+';transition-delay:'+i*90+'ms"><div class="ico">'+d.ic+'</div><div><div class="lvl">'+lv(r.score)+' · '+Math.round(r.score)+' %</div><h3>'+d.n+'</h3><div class="meter"><i data-w="'+r.score+'"></i></div><p>'+r.why+'</p>'+(r.action?'<p><b>Première action :</b> '+r.action+'</p>':"")+'<div class="row"><button class="btn alt" data-o="'+r.id+'" data-t="0">Voir le processus</button><button class="btn alt" data-o="'+r.id+'" data-t="1">Loi et chiffres</button></div></div></div>'}).join("")+
+ (res.alerts.length?'<h3 style="margin-top:22px">À savoir</h3>'+res.alerts.map(a=>'<div class="alert">⚠️ '+a+'</div>').join(""):"")+
+ '<h3 style="margin-top:22px">Ordre conseillé</h3><div class="tl" style="--c:#0b7a8a">'+res.ord.map((o,i)=>'<div class="st" style="--j:'+i+';--c:'+R[o[0]].c+'"><span class="n">'+(i+1)+'</span><b>'+R[o[0]].ic+' '+o[1]+'</b><span>'+o[2]+'</span></div>').join("")+'</div>'+
+ (res.qs&&res.qs.length?'<h3 style="margin-top:22px">Pour affiner</h3><ul class="l">'+res.qs.map(q=>"<li>"+q+"</li>").join("")+"</ul>":"")+
+ '<div class="row"><button class="btn alt" onclick="window.print()">🖨️ Imprimer ou enregistrer en PDF</button></div>';
+ el.classList.add("show");el.querySelectorAll("[data-o]").forEach(b=>b.onclick=()=>openR(b.dataset.o,+b.dataset.t));
+ el.scrollIntoView({behavior:"smooth",block:"start"});
+ requestAnimationFrame(()=>setTimeout(()=>{el.querySelectorAll(".rv").forEach(x=>x.classList.add("in"));el.querySelectorAll(".meter i").forEach(m=>m.style.width=m.dataset.w+"%")},350))}
+/* ===== PAGE ===== */
+const $=i=>document.getElementById(i);
+let DONE={};try{DONE=JSON.parse(localStorage.getItem("ia2")||"{}")}catch(e){}
+const sv=()=>{try{localStorage.setItem("ia2",JSON.stringify(DONE))}catch(e){}};
+const cnt=id=>S[id].v[0].steps.length;
+function openR(id){showD(id)}
+function confetti(){if(matchMedia("(prefers-reduced-motion:reduce)").matches)return;for(let i=0;i<28;i++){const e=document.createElement("i");e.className="cf";e.style.cssText="left:"+Math.random()*100+"%;background:"+["#ffc83d","#2e9e5b","#e4572e","#1b8aa6","#7b5cd6"][i%5]+";animation-delay:"+Math.random()*.4+"s";document.body.appendChild(e);setTimeout(()=>e.remove(),2400)}}
+function choose(id){const d=R[id],el=$("demarche");el.style.setProperty("--c",d.c);
+ el.innerHTML='<button class="back" id="bk">← Choisir une autre démarche</button><h2>'+d.ic+" "+d.n+'</h2><p class="lead" style="max-width:720px">'+d.tag+'.</p><h3 style="margin-top:22px;font-size:22px">Quelle est votre situation ?</h3><div class="opts">'+CH[id].map((o,i)=>'<button class="opt" style="--j:'+i+'" data-k="'+o[0]+'"><span class="oi">'+o[1]+"</span><b>"+o[2]+"</b><small>"+o[3]+"</small></button>").join("")+"</div>";
+ el.classList.add("show");$("droits").style.display="none";
+ el.querySelectorAll(".opt").forEach(b=>b.onclick=()=>b.dataset.k==="aide"?helper():showD(id,b.dataset.k));
+ $("bk").onclick=()=>{el.classList.remove("show");$("droits").style.display="";$("droits").scrollIntoView({behavior:"smooth"})};
+ window.scrollTo({top:el.getBoundingClientRect().top+scrollY-70,behavior:"smooth"})}
+function showD(id,vk){if(!vk&&S[id].v.length>1)return choose(id);const d=R[id],s=S[id],v=s.v.find(x=>x.k===vk)||s.v[0],key=id+":"+v.k,dn=DONE[key]||(DONE[key]=[]),n=v.steps.length;
+ const el=$("demarche");el.style.setProperty("--c",d.c);
+ let h='<button class="back" id="bk">← Choisir une autre démarche</button><h2>'+d.ic+" "+d.n+'</h2><p class="lead" style="max-width:720px">'+(v.i||s.i).replace("{n}",n)+'</p>';
+ if(s.v.length>1)h+='<p class="sub" style="margin:14px 0 6px"><b>Votre situation :</b></p><div class="seg" style="--c:'+d.c+'">'+s.v.map(x=>'<button data-k="'+x.k+'" class="'+(x.k===v.k?"on":"")+'">'+x.l+"</button>").join("")+"</div>";
+ h+='<div class="card" style="padding:12px 16px;margin:12px 0 22px"><div style="display:flex;justify-content:space-between;font-weight:700;margin-bottom:6px"><span>Ma progression</span><span id="pc">'+dn.length+"/"+n+' étapes</span></div><div class="pg"><i id="pb" style="width:'+dn.length/n*100+'%"></i></div></div>';
+ h+='<div class="tlw">'+v.steps.map((st,i)=>'<article class="sc2 rv'+(dn.includes(i)?" done":"")+'" id="s'+i+'" style="transition-delay:'+Math.min(i,4)*70+'ms"><div class="num">'+(dn.includes(i)?"✓":i+1)+'</div><div class="bd"><h3>'+st.t+'</h3><ul class="ck">'+st.b.map(x=>"<li>"+x+"</li>").join("")+"</ul>"+(st.nb?'<div class="nb"><b>N.B.</b> '+st.nb+"</div>":"")+(st.plus?'<div class="plus"><b>À savoir :</b> '+st.plus+"</div>":"")+'<label class="dn"><input type="checkbox" data-i="'+i+'"'+(dn.includes(i)?" checked":"")+"> J’ai terminé cette étape</label></div></article>").join("")+"</div>";
+ h+='<details class="more"><summary>Plus d’infos : chiffres, documents, points d’attention et sources</summary><h3 style="margin-top:14px">En un coup d’œil</h3><div class="facts">'+[["Organisme",d.qui],["Loi",d.loi],["Durée",d.duree]].concat(d.ch).map(f=>'<div class="fact"><small>'+f[0]+"</small><b>"+f[1]+"</b></div>").join("")+"</div>";
+ h+='<h3 style="margin-top:22px">Documents à préparer</h3><div class="docs">'+d.docs.map(x=>'<span class="doc">'+x+"</span>").join("")+"</div>";
+ h+='<h3 style="margin-top:22px">Points d’attention</h3><ul class="l">'+d.pie.map(x=>"<li>"+x+"</li>").join("")+"</ul>";
+ h+='<h3 style="margin-top:22px">Sources</h3>'+d.src.map(k=>{const q=SRC[k];return(q.u?'<a class="srcl" target="_blank" rel="noopener" href="'+q.u+'">':'<div class="srcl">')+"<b>"+q.n+"</b><small>"+q.d+(q.u?" ↗":"")+"</small>"+(q.u?"</a>":"</div>")}).join("");
+ h+="</details>";el.innerHTML=h;el.classList.add("show");$("droits").style.display="none";
+ el.querySelectorAll(".seg button").forEach(b=>b.onclick=()=>showD(id,b.dataset.k));
+ $("bk").onclick=()=>{el.classList.remove("show");$("droits").style.display="";document.getElementById("droits").scrollIntoView({behavior:"smooth"})};
+ el.querySelectorAll(".dn input").forEach(c=>c.onchange=()=>{const i=+c.dataset.i,was=dn.length;if(c.checked){if(!dn.includes(i))dn.push(i)}else dn.splice(dn.indexOf(i),1);sv();
+  const a=$("s"+i);a.classList.toggle("done",c.checked);a.querySelector(".num").textContent=c.checked?"✓":i+1;$("pc").textContent=dn.length+"/"+n+" étapes";$("pb").style.width=dn.length/n*100+"%";
+  if(c.checked&&dn.length===n)confetti()});
+ const io2=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io2.unobserve(e.target)}}),{threshold:.1});el.querySelectorAll(".rv").forEach(x=>io2.observe(x));
+ window.scrollTo({top:el.getBoundingClientRect().top+scrollY-70,behavior:"smooth"})}
+$("tags").innerHTML=TAGS.map(t=>'<button class="ch" data-k="'+t[0]+'" style="--c:'+R[t[0]].c+'">'+t[1]+"</button>").join("");
+document.querySelectorAll("#tags .ch").forEach(b=>b.onclick=()=>{const k=b.dataset.k;sel.has(k)?sel.delete(k):sel.add(k);b.classList.toggle("on",sel.has(k))});
+document.querySelectorAll("[data-ex]").forEach(b=>b.onclick=()=>{$("tx").value=EXS[+b.dataset.ex];$("tx").focus()});
+$("go").onclick=()=>{lastIdea=$("tx").value;show(analyze(lastIdea,sel),false)};
+$("orb").insertAdjacentHTML("beforeend",IDS.map((id,i)=>'<button class="it" style="--c:'+R[id].c+';--a:'+i*360/IDS.length+'deg;--r:clamp(110px,16vw,150px)" data-o="'+id+'" aria-label="'+R[id].n+'">'+R[id].ic+"<small>"+R[id].n.split(" ")[0]+"</small></button>").join(""));
+document.querySelectorAll("#orb .it").forEach(b=>b.onclick=()=>showD(b.dataset.o));
+$("g5").innerHTML=IDS.map(id=>'<button class="card rc" style="--c:'+R[id].c+'" data-o="'+id+'"><span class="ico">'+R[id].ic+"</span><h3>"+R[id].n+'</h3><small>'+R[id].tag+'</small><span class="cn">Choisir ma situation →</span></button>').join("");
+document.querySelectorAll("#g5 .rc").forEach(b=>b.onclick=()=>showD(b.dataset.o));
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll(".rv").forEach(x=>io.observe(x));
+/* ===== FOND : RÉSEAU ===== */
+(function(){const cv=$("net");let cx=null;try{cx=cv.getContext("2d")}catch(e){}if(!cx)return;let W,H,N=[],mx=-9,my=-9;
+ const rs=()=>{W=cv.width=innerWidth;H=cv.height=innerHeight;N=Array.from({length:Math.round(Math.min(60,W*H/17000))},()=>({x:Math.random()*W,y:Math.random()*H,vx:(Math.random()-.5)*.4,vy:(Math.random()-.5)*.4}))};
+ rs();addEventListener("resize",rs);addEventListener("pointermove",e=>{mx=e.clientX;my=e.clientY});const still=matchMedia("(prefers-reduced-motion:reduce)").matches;
+ const fr=()=>{cx.clearRect(0,0,W,H);N.forEach(n=>{if(!still){const dx=mx-n.x,dy=my-n.y,d=Math.hypot(dx,dy);if(d<150&&d>1){n.vx+=dx/d*.01;n.vy+=dy/d*.01}n.vx*=.996;n.vy*=.996;n.x+=n.vx;n.y+=n.vy;if(n.x<0||n.x>W)n.vx*=-1;if(n.y<0||n.y>H)n.vy*=-1}cx.beginPath();cx.arc(n.x,n.y,2,0,7);cx.fillStyle="rgba(11,122,138,.4)";cx.fill()});
+  for(let i=0;i<N.length;i++)for(let j=i+1;j<N.length;j++){const d=Math.hypot(N[i].x-N[j].x,N[i].y-N[j].y);if(d<130){cx.strokeStyle="rgba(11,122,138,"+(1-d/130)*.22+")";cx.beginPath();cx.moveTo(N[i].x,N[i].y);cx.lineTo(N[j].x,N[j].y);cx.stroke()}}
+  if(!still)requestAnimationFrame(fr)};fr()})();
+/* ===== ANALYSE PAR IA (si disponible) ===== */
+const KB=IDS.map(id=>{const d=R[id];return"## "+d.n+" ("+id+")\nOrganisme : "+d.qui+"\nLoi : "+d.loi+"\nDurée : "+d.duree+"\nProtège : "+d.quoi+"\nNe protège pas : "+d.non+"\nChiffres : "+d.ch.map(c=>c[0]+" = "+c[1]).join(" ; ")+"\nPoints d’attention : "+d.pie.join(" ; ")}).join("\n\n");
+let sample=null;
+try{if(window.claude&&claude.use)claude.use("sample").then(s=>{if(s){sample=s;$("ai").hidden=false}}).catch(()=>{})}catch(e){}
+$("ai").onclick=async()=>{const idea=$("tx").value.trim();if(idea.length<15){$("tx").focus();$("tx").placeholder="Décris ton idée en une ou deux phrases d’abord.";return}
+ const b=$("ai");b.disabled=true;b.innerHTML='<span class="spin"></span>Analyse en cours…';
+ const prompt="Tu es un guide pédagogique sur la propriété intellectuelle et le statut Startup en Tunisie. Utilise UNIQUEMENT les faits de la base ci-dessous. Si une information n’y figure pas, ne l’invente pas et dis de vérifier auprès de l’organisme. Tu ne donnes pas d’avis juridique.\n\nBASE :\n"+KB+"\n\nIDÉE DE L’UTILISATEUR :\n"+idea+"\n\nCases cochées : "+[...sel].join(", ")+"\n\nRéponds en JSON strict, sans texte autour ni balises : {\"resume\":\"2 phrases en français simple\",\"recs\":[{\"id\":\"societe|startup|brevet|auteur|marque|dessin\",\"score\":0-100,\"why\":\"pourquoi, 1 à 2 phrases\",\"action\":\"première action concrète\"}] (les 6 ids, triés par pertinence),\"alerts\":[\"pièges à signaler, 0 à 4\"],\"ord\":[[\"id\",\"étape\",\"détail\"]] (4 à 6 étapes dans l’ordre conseillé),\"qs\":[\"1 à 3 questions pour affiner\"]}";
+ try{const out=await sample(prompt,{modelTier:"default",cache:false});let t=(out.text||"").trim().replace(/^```json|^```|```$/g,"").trim();const j=JSON.parse(t.slice(t.indexOf("{"),t.lastIndexOf("}")+1));
+  const ok=IDS.slice();const recs=(j.recs||[]).filter(r=>ok.includes(r.id)).map(r=>({id:r.id,score:Math.max(5,Math.min(98,+r.score||10)),why:r.why||"",action:r.action}));
+  IDS.forEach(id=>{if(!recs.find(r=>r.id===id))recs.push({id,score:8,why:"Peu lié à ton idée à première vue."})});recs.sort((a,b)=>b.score-a.score);
+  show({resume:j.resume,recs,alerts:j.alerts||[],ord:(j.ord||[]).filter(o=>ok.includes(o[0])),qs:j.qs||[]},true)}
+ catch(e){show(analyze(idea,sel),false);$("resultat").insertAdjacentHTML("afterbegin",'<div class="alert">L’analyse IA n’est pas disponible pour le moment. Voici l’analyse instantanée.</div>')}
+ b.disabled=false;b.innerHTML="✨ Analyse approfondie par IA"};
+/* ===== CONSEILLER (CHAT) ===== */
+const STEPS=IDS.map(id=>"### "+R[id].n+"\n"+S[id].v.map(v=>"Variante « "+(v.l||"unique")+" » : "+v.steps.map((s,i)=>(i+1)+". "+s.t).join(" ; ")).join("\n")).join("\n");
+const hist=[];
+const SUG=["Quelle forme de société choisir ?","Mon idée est une application : que protéger ?","Comment obtenir le label Startup ?","J’ai une invention : que faire ?"];
+function bub(role,t,open){const m=$("msgs"),d=document.createElement("div");d.className="msg "+role;d.textContent=t;
+ if(open&&open.length){const r=document.createElement("div");r.className="opn";open.filter(i=>R[i]).slice(0,2).forEach(i=>{const b=document.createElement("button");b.textContent=R[i].ic+" Ouvrir : "+R[i].n;b.onclick=()=>{$("chat").hidden=true;showD(i)};r.appendChild(b)});d.appendChild(r)}
+ m.appendChild(d);m.scrollTop=m.scrollHeight;return d}
+function localReply(q){const n=" "+norm(q)+" ",has=a=>a.some(k=>n.includes(k));
+ if(has(["sarl","suarl","societe","forme juridique","associe","creer une entreprise","creer ma","capital","sa "])){
+  if(has(["seul","solo","unique","moi seul"]))return{reply:"Si tu te lances seul, la SUARL (associé unique, capital minimum indicatif de 1 000 TND) est la forme prévue.",open:["societe"]};
+  if(has(["investisseur","levee","7 ","sept","bourse"]))return{reply:"Avec beaucoup d’actionnaires ou des investisseurs, la SA (7 actionnaires minimum, actions librement cessibles) peut convenir. À 2 à 50 associés, la SARL reste la forme la plus courante.",open:["societe"]};
+  return{reply:"Seul : SUARL. De 2 à 50 associés : SARL. À partir de 7 actionnaires : SA. Ouvre la démarche pour être guidé pas à pas.",open:["societe"]}}
+ if(has(["startup","label","pre-label","prelabel","poc"]))return{reply:"Le label Startup se demande via le portail des Startups : 100 TD, comité de 9 membres, 5 avis favorables. Les étapes diffèrent si ta société existe déjà ou non.",open:["startup"]};
+ if(has(["brevet","invention","capteur","procede","innorpi"]))return{reply:"Une invention technique nouvelle, inventive et industrielle peut être brevetée à l’INNORPI pour 20 ans. Ne la divulgue pas avant le dépôt.",open:["brevet"]};
+ if(has(["auteur","logiciel","application","appli","musique","photo","livre","code","otdav"]))return{reply:"Une œuvre originale (code, texte, musique, photo…) est protégée dès sa création, sans formalité. Un dépôt volontaire à l’OTDAV aide à prouver la date.",open:["auteur"]};
+ if(has(["marque","logo","slogan","nom commercial"]))return{reply:"Une marque (nom, logo, slogan) se dépose à l’INNORPI et dure 10 ans, renouvelable indéfiniment.",open:["marque"]};
+ if(has(["dessin","design","emballage","apparence","packaging","forme"]))return{reply:"L’apparence d’un produit se protège par un dessin ou modèle déposé à l’INNORPI, pour 5, 10 ou 15 ans.",open:["dessin"]};
+ return{reply:"Je peux t’aider à choisir entre créer une société, le label Startup, le brevet, le droit d’auteur, la marque et le dessin et modèle. Décris ton projet en une phrase.",open:[]}}
+async function ask(q){bub("me",q);hist.push("Utilisateur : "+q);const w=bub("bot","…");w.classList.add("typ");$("ci").disabled=true;
+ let out=null;
+ if(sample){try{const p="Tu es le conseiller du site « De l’idée à l’action » (Tunisie). Aide l’utilisateur à choisir la bonne démarche (création de société, label Startup, brevet, droit d’auteur, marque, dessin et modèle) et réponds à ses questions. Utilise UNIQUEMENT la base ci-dessous. Si l’information n’y figure pas, dis-le et oriente vers l’organisme compétent. Tu ne donnes pas d’avis juridique. Réponds en 2 à 5 phrases simples, dans la langue de l’utilisateur (français, arabe, ou dialecte tunisien en lettres latines). Pose au plus une question de clarification.\n\nBASE :\n"+KB+"\n\nÉTAPES DES DÉMARCHES :\n"+STEPS+"\n\nCONVERSATION :\n"+hist.slice(-8).join("\n")+"\n\nRéponds en JSON strict, sans texte autour : {\"reply\":\"...\",\"open\":[\"societe|startup|brevet|auteur|marque|dessin\"] (0 à 2 démarches à proposer)}";
+  const r=await sample(p,{modelTier:"default",cache:false});let t=(r.text||"").trim().replace(/^```json|^```|```$/g,"").trim();
+  try{const j=JSON.parse(t.slice(t.indexOf("{"),t.lastIndexOf("}")+1));out={reply:String(j.reply||t),open:j.open||[]}}catch(e){out={reply:t,open:[]}}}catch(e){out=null}}
+ if(!out)out=localReply(q);
+ w.remove();hist.push("Conseiller : "+out.reply);bub("bot",out.reply,out.open);$("ci").disabled=false;$("ci").focus()}
+function openChat(){$("chat").hidden=false;if(!$("msgs").children.length){bub("bot","Salut ! Je suis ton conseiller. Dis-moi ce que tu veux faire (créer une société, protéger une idée, obtenir le label Startup…) et je t’oriente.");$("sug").innerHTML=SUG.map(s=>'<button class="ch">'+s+"</button>").join("");$("sug").querySelectorAll("button").forEach(b=>b.onclick=()=>{$("sug").innerHTML="";ask(b.textContent)})}$("ci").focus()}
+$("fab").onclick=openChat;$("cx").onclick=()=>$("chat").hidden=true;
+$("cf").onsubmit=e=>{e.preventDefault();const v=$("ci").value.trim();if(!v)return;$("ci").value="";$("sug").innerHTML="";ask(v)};
+</script>
+</body>
+</html>
